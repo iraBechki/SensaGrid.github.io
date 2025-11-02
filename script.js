@@ -1,0 +1,9 @@
+// Wait for the page to load
+document.addEventListener('DOMContentLoaded', function() {
+    const button = document.getElementById('myButton');
+    const message = document.getElementById('message');
+    
+    button.addEventListener('click', function() {
+        message.textContent = '🎉 Button clicked! Your JavaScript is working!';
+    });
+});
